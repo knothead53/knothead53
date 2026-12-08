@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276">
+<title>knothead53</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#292c2e" stroke-width="1"/></pattern><clipPath id="frame"><rect width="960" height="276" rx="14"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="276" fill="#17191b"/>
+<path fill="url(#grid)" d="M580 0h380v276H580z"/>
+<path fill="none" stroke="#33373a" d="M32 43H928M32 235H928"/>
+<path fill="none" stroke="#43484b" stroke-dasharray="3 8" d="M750 55v169M624 139h252"/>
+<circle cx="750" cy="139" r="58" fill="#1d2022" stroke="#505658"/>
+<path fill="none" stroke="#3e4446" d="M692 139h116M750 81v116"/>
+<ellipse cx="750" cy="139" rx="137" ry="40" transform="rotate(-27 750 139)" fill="none" stroke="#e49a69" stroke-width="2"/>
+<circle cx="862" cy="75" r="5.5" fill="#e49a69"/>
+<circle cx="750" cy="139" r="3" fill="#d5cfbd"/>
+<text x="52" y="88" fill="#e49a69" font-family="monospace" font-size="20" letter-spacing="4">THE WORKBENCH</text>
+<text x="48" y="168" fill="#f3ead7" font-family="system-ui,Segoe UI,sans-serif" font-weight="750" font-size="76" letter-spacing="-4">knothead53</text>
+<text x="52" y="213" fill="#c4c1b8" font-family="system-ui,Segoe UI,sans-serif" font-size="25">Space · Local AI · Game development</text>
+</g>
+</svg>
